@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SEAIT Transaction System - FAQs</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff8f0;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background-color: #ff6600;
+      color: white;
+      padding: 1.8rem 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    nav {
+      margin-top: 1rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1.2rem;
+      font-weight: 700;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+    nav a:hover, nav a:focus {
+      color: #ffe0b2;
+      text-decoration: underline;
+      outline: none;
+    }
+    main {
+      flex-grow: 1;
+      max-width: 900px;
+      margin: 2rem auto 3rem;
+      padding: 0 1rem 2rem;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255, 102, 0, 0.3);
+    }
+    h2 {
+      color: #ff6600;
+      font-weight: 700;
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .faq-item {
+      border-bottom: 1px solid #ff6600;
+      padding: 1rem 0;
+    }
+    .faq-question {
+      font-weight: 700;
+      font-size: 1.2rem;
+      cursor: pointer;
+      position: relative;
+      padding-right: 25px;
+    }
+    .faq-question::after {
+      content: '+';
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1.5rem;
+      color: #ff6600;
+      transition: transform 0.3s ease;
+      user-select: none;
+    }
+    .faq-question.active::after {
+      content: '-';
+      transform: translateY(-50%) rotate(180deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+      font-size: 1rem;
+      line-height: 1.5;
+      margin-top: 0.5rem;
+      color: #444;
+    }
+    .faq-answer.open {
+      max-height: 500px; /* enough to reveal content */
+    }
+.submit-comment {
+  width: 110px;
+  height: 40px;
+  font-size: 1em;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #666;
+      border-top: 1px solid #ff6600;
+      background-color: #fff8f0;
+      margin-top: auto;
+    }
+
+    /* Rating and Comments Styles */
+    .stars {
+      cursor: pointer;
+      color: #ccc;
+      font-size: 1.9rem;
+      user-select: none;
+    }
+    .stars .star:hover,
+    .stars .star.hovered,
+    .stars .star.selected {
+      color: #ff6600;
+    }
+    .comments-list p {
+      border-top: 5px solid #eee;
+      padding: 5px 0;
+      margin: 0;
+      font-style: italic;
+      background-color: orange;
+      border-radius: 10px;
+      padding-left: 10px;
+    }
+    @media (max-width: 600px) {
+      main {
+        margin: 1rem;
+        padding-bottom: 1rem;
+      }
+      header h1 {
+        font-size: 2rem;
+      }
+      nav a {
+        margin: 0.5rem 0.8rem;
+        font-size: 1rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+      textarea {
+        width: 100%;
+        box-sizing: border-box;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+<h1>SEAIT Transaction System</h1>
+<nav>
+<a href="index.html#home">Home</a>
+<a href="about.html#about">About</a>
+<a href="contact.html#contact">Contact</a>
+<a href="faq.html#faqs">FAQs</a>
+</nav>
+</header>
+
+<main id="faqs">
+
+
+
+<div class="faq-item">
+<div class="faq-question" tabindex="0">What is SEAIT Transaction System?</div>
+<div class="faq-answer">
+SEAIT Transaction System is a fast, reliable, and secure platform designed to manage and process financial transactions in real-time.
+
+
+<div class="rating-section" style="margin-top:1rem;">
+<div><strong>Rate this:</strong></div>
+<div class="stars" data-faq-index="1">
+<span class="star" data-value="1">&#9733;</span>
+<span class="star" data-value="2">&#9733;</span>
+<span class="star" data-value="3">&#9733;</span>
+<span class="star" data-value="4">&#9733;</span>
+<span class="star" data-value="5">&#9733;</span>
+</div>
+<div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+</div>
+
+<div class="comment-section" style="margin-top:1rem;">
+<div><strong>Leave a comment:</strong></div>
+<textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+<button style="background-color: orange; " class="submit-comment" >Submit</button>
+<div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+</div>
+</div>
+</div>
+
+
+<div class="faq-item">
+<div class="faq-question" tabindex="0">How does SEAIT ensure transaction security?</div>
+<div class="faq-answer">
+We use advanced encryption, continuous monitoring, and fraud prevention protocols to protect your transactions and sensitive data.
+
+<div class="rating-section" style="margin-top:1rem;">
+<div><strong>Rate this:</strong></div>
+<div class="stars" data-faq-index="1">
+<span class="star" data-value="1">&#9733;</span>
+<span class="star" data-value="2">&#9733;</span>
+<span class="star" data-value="3">&#9733;</span>
+<span class="star" data-value="4">&#9733;</span>
+<span class="star" data-value="5">&#9733;</span>
+</div>
+<div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+</div>
+
+<div class="comment-section" style="margin-top:1rem;">
+<div><strong>Leave a comment:</strong></div>
+<textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+<button style="background-color: orange; " class="submit-comment" >Submit</button>
+<div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+</div>
+</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question" tabindex="0">Can I integrate SEAIT with my existing payment systems?</div>
+<div class="faq-answer">
+Yes, SEAIT supports easy integration through APIs and connectors compatible with most existing payment and accounting systems.
+
+<div class="rating-section" style="margin-top:1rem;">
+<div><strong>Rate this:</strong></div>
+          <div class="stars" data-faq-index="2">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button style="background-color: orange; " class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" tabindex="0">Is there a mobile app for SEAIT?</div>
+      <div class="faq-answer">
+        Currently, SEAIT is accessed through a mobile-optimized website; dedicated mobile apps are in development.
+
+        <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+          <div class="stars" data-faq-index="3">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button style="background-color: orange; " class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="faq-item">
+      <div class="faq-question" tabindex="0">What types of transactions are supported?</div>
+      <div class="faq-answer">
+        SEAIT supports real-time payments, fund transfers, invoice payments, and multi-currency transactions with full reporting.
+
+        <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+          <div class="stars" data-faq-index="4">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" tabindex="0">How can I get support if I encounter issues?</div>
+      <div class="faq-answer">
+        Our support team is ready to help via email, phone, or our online support portal. We typically respond within 24 hours.
+
+        <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+          <div class="stars" data-faq-index="5">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button style="background-color: orange; " class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" tabindex="0">Are there fees associated with using SEAIT?</div>
+      <div class="faq-answer">
+        SEAIT offers various pricing plans. For detailed information, please contact our sales team or visit the Pricing section of our website.
+
+        <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+          <div class="stars" data-faq-index="6">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" tabindex="0">Can the system handle international transactions?</div>
+      <div class="faq-answer">
+        Yes, it supports multiple currencies and cross-border transaction processing with corresponding compliance.
+
+        <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+          <div class="stars" data-faq-index="7">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; " class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question" tabindex="0">How is data integrity maintained during transaction processing?</div>
+      <div class="faq-answer">
+        The system enforces strict validation checks and database consistency rules to avoid data corruption or lost transactions.
+
+        <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+          <div class="stars" data-faq-index="8">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; " class="submit-comment" >Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+<div class="faq-item">
+      <div class="faq-question" tabindex="0">What main problem does the SEA Institute of Technology Transaction System aim to solve?
+</div>
+      <div class="faq-answer">
+        
+It aims to solve inefficiency and time wastage caused by queues and delays in walk-in transactions.
+
+        <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+          <div class="stars" data-faq-index="6">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+<div class="faq-item">
+      <div class="faq-question" tabindex="0">What is the proposed solution to improve accessibility and convenience for students?
+
+</div>
+      <div class="faq-answer">
+        
+The solution is to create an online self-service portal that provides 24/7 accessibility and real-time information.
+
+
+
+        <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+          <div class="stars" data-faq-index="6">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="faq-item">
+      <div class="faq-question" tabindex="0">According to the validation board, what was one of the riskiest assumptions about the new system?</div>
+      <div class="faq-answer">
+        One risky assumption is that students will prefer the online portal over the traditional walk-in system.
+         <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+           <div class="stars" data-faq-index="6">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+<div class="faq-item">
+      <div class="faq-question" tabindex="0">What success criteria were used to measure the system’s effectiveness in Experiment 1?
+</div>
+      <div class="faq-answer">
+       80% of all student transactions should be completed through the online system portal.
+         <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+           <div class="stars" data-faq-index="6">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+<div class="faq-item">
+      <div class="faq-question" tabindex="0"> What key learning did the team discover from the experiments?
+
+</div>
+      <div class="faq-answer">
+       They learned that time wasted waiting in line is the most significant concern for students, and that automation helps reduce manual work.
+
+         <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+           <div class="stars" data-faq-index="6">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="faq-item">
+      <div class="faq-question" tabindex="0"> How much was the reduction in staff time spent on manual inquiries according to the time-motion study?
+
+</div>
+      <div class="faq-answer">
+       The study showed a 78% reduction in staff time spent on repetitive manual inquiries.
+
+
+         <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+           <div class="stars" data-faq-index="6">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+
+
+<div class="faq-item">
+      <div class="faq-question" tabindex="0">  What percentage of students highly valued the 24/7 access and convenience of the system?
+
+</div>
+      <div class="faq-answer">
+       85% of the respondents highly valued the 24/7 access and convenience.
+
+
+         <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+           <div class="stars" data-faq-index="6">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+
+<div class="faq-item">
+      <div class="faq-question" tabindex="0">  What was the result of the initial payment gateway testing?
+
+</div>
+      <div class="faq-answer">
+       
+It showed only 1.5% reported errors.
+
+         <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+           <div class="stars" data-faq-index="6">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+
+<div class="faq-item">
+      <div class="faq-question" tabindex="0"> What lesson was learned regarding communication and transparency?
+
+
+</div>
+      <div class="faq-answer">
+       
+Early communication and transparency are crucial for building student trust in the system.
+
+         <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+           <div class="stars" data-faq-index="6">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+
+<div class="faq-item">
+      <div class="faq-question" tabindex="0"> What did the queue time reduction at the Registrar’s Office indicate about the system’s impact?
+
+</div>
+      <div class="faq-answer">
+       
+The queue time was reduced by 75%, indicating a significant improvement in efficiency during enrollment.
+
+
+
+         <div class="rating-section" style="margin-top:1rem;">
+          <div><strong>Rate this:</strong></div>
+           <div class="stars" data-faq-index="6">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+          </div>
+          <div class="rating-value" style="margin-top:0.3rem;">No rating yet</div>
+        </div>
+
+        <div class="comment-section" style="margin-top:1rem;">
+          <div><strong>Leave a comment:</strong></div>
+          <textarea rows="3" cols="110" placeholder="Write your comment here..."></textarea><br />
+          <button  style="background-color: orange; "class="submit-comment">Submit</button>
+          <div class="comments-list" style="margin-top: 1rem; font-size: 0.9rem; color: #555;"></div>
+        </div>
+      </div>
+    </div>
+
+
+  </main>
+
+  <footer>
+    &copy; 2025 Secure Transaction System. All rights reserved.
+  </footer>
+
+  <script>
+    // FAQ toggle for showing/hiding answers
+    const questions = document.querySelectorAll('.faq-question');
+    questions.forEach(q => {
+      q.addEventListener('click', () => {
+        const isOpen = q.classList.contains('active');
+        questions.forEach(item => {
+          item.classList.remove('active');
+          item.nextElementSibling.classList.remove('open');
+        });
+        if (!isOpen) {
+          q.classList.add('active');
+          q.nextElementSibling.classList.add('open');
+        }
+      });
+      q.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          q.click();
+        }
+      });
+    });
+
+    // Rating star interaction
+    document.querySelectorAll('.rating-section .stars').forEach(starsContainer => {
+      const stars = starsContainer.querySelectorAll('.star');
+      const ratingValueDisplay = starsContainer.nextElementSibling;
+      let selectedRating = 0;
+
+      stars.forEach(star => {
+        star.addEventListener('mouseover', () => {
+          stars.forEach(s => s.classList.remove('hovered'));
+          for (let i = 0; i < star.dataset.value; i++) {
+            stars[i].classList.add('hovered');
+          }
+        });
+        star.addEventListener('mouseout', () => {
+          stars.forEach(s => s.classList.remove('hovered'));
+          if (selectedRating > 0) {
+            for (let i = 0; i < selectedRating; i++) {
+              stars[i].classList.add('selected');
+            }
+          }
+        });
+        star.addEventListener('click', () => {
+          selectedRating = star.dataset.value;
+          ratingValueDisplay.textContent = `Rating: ${selectedRating} / 5`;
+          stars.forEach(s => s.classList.remove('selected'));
+          for (let i = 0; i < selectedRating; i++) {
+            stars[i].classList.add('selected');
+          }
+        });
+      });
+    });
+
+    // Comment submission
+    document.querySelectorAll('.comment-section').forEach(section => {
+      const textarea = section.querySelector('textarea');
+      const submitBtn = section.querySelector('.submit-comment');
+      const commentsList = section.querySelector('.comments-list');
+
+      submitBtn.addEventListener('click', () => {
+        const comment = textarea.value.trim();
+        if (comment.length === 0) {
+          alert('Please write a comment before submitting.');
+          return;
+        }
+        const p = document.createElement('p');
+        p.textContent = comment;
+        commentsList.appendChild(p);
+        textarea.value = '';
+      });
+    });
+    
+  </script>
+</body>
+</html>
